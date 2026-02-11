@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Odin Dashboard</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@mdi/font@latest/css/materialdesignicons.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="layout">
+      <aside class="sidebar">
+        <div class="brand">
+          <img src="assets/brand/logo.jpg" alt="Dashboard logo" />
+          <span>Dashboard</span>
+        </div>
+        <nav class="nav">
+          <a class="nav-item" href="#">
+            <span class="mdi mdi-home"></span>
+            Home
+          </a>
+          <a class="nav-item" href="#">
+            <span class="mdi mdi-account-circle"></span>
+            Profile
+          </a>
+          <a class="nav-item" href="#">
+            <span class="mdi mdi-message"></span>
+            Messages
+          </a>
+          <a class="nav-item" href="#">
+            <span class="mdi mdi-history"></span>
+            History
+          </a>
+          <a class="nav-item" href="#">
+            <span class="mdi mdi-file-document-outline"></span>
+            Tasks
+          </a>
+          <a class="nav-item" href="#">
+            <span class="mdi mdi-account-group"></span>
+            Communities
+          </a>
+          <div class="nav-spacer"></div>
+          <a class="nav-item" href="#">
+            <span class="mdi mdi-cog"></span>
+            Settings
+          </a>
+          <a class="nav-item" href="#">
+            <span class="mdi mdi-help-circle"></span>
+            Support
+          </a>
+          <a class="nav-item" href="#">
+            <span class="mdi mdi-shield-check"></span>
+            Privacy
+          </a>
+        </nav>
+      </aside>
+
+      <header class="header">
+        <div class="header-top">
+          <label class="search">
+            <span class="mdi mdi-magnify"></span>
+            <input type="text" placeholder="Search" />
+          </label>
+          <div class="user-area">
+            <span class="mdi mdi-bell-outline"></span>
+            <img
+              class="avatar"
+              src="assets/avatars/user1.jpg"
+              alt="User avatar"
+            />
+            <span class="user-name">Morgan Oakley</span>
+          </div>
+        </div>
+        <div class="header-bottom">
+          <div class="greeting">
+            <img
+              class="avatar-lg"
+              src="assets/avatars/user1.jpg"
+              alt="User avatar"
+            />
+            <div>
+              <p>Hi there,</p>
+              <h1>Morgan Oakley <span class="handle">(@morgan)</span></h1>
+            </div>
+          </div>
+          <div class="actions">
+            <button type="button">New</button>
+            <button type="button">Upload</button>
+            <button type="button">Share</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="projects">
+          <div class="section-header">
+            <h2>Your Projects</h2>
+          </div>
+          <div class="projects-grid">
+            <article class="card project-card">
+              <h3>Super Cool Project</h3>
+              <p>
+                Sed tempus ut lacus ut scelerisque. Suspendisse sollicitudin
+                nibh erat, id facilisis felis accumsan nec.
+              </p>
+              <div class="card-actions">
+                <span class="mdi mdi-star-outline"></span>
+                <span class="mdi mdi-eye-outline"></span>
+                <span class="mdi mdi-share-variant-outline"></span>
+              </div>
+            </article>
+            <article class="card project-card">
+              <h3>Less Cool Project</h3>
+              <p>
+                Nullam condimentum ipsum ut lectus vehicula consectetur. Quisque
+                sed dolor tincidunt, consectetur sapien et, facilisis dolor.
+              </p>
+              <div class="card-actions">
+                <span class="mdi mdi-star-outline"></span>
+                <span class="mdi mdi-eye-outline"></span>
+                <span class="mdi mdi-share-variant-outline"></span>
+              </div>
+            </article>
+            <article class="card project-card">
+              <h3>Impossible App</h3>
+              <p>
+                In hac habitasse platea dictumst. Vivamus dictum rutrum arcu, a
+                placerat velit sagittis id.
+              </p>
+              <div class="card-actions">
+                <span class="mdi mdi-star-outline"></span>
+                <span class="mdi mdi-eye-outline"></span>
+                <span class="mdi mdi-share-variant-outline"></span>
+              </div>
+            </article>
+            <article class="card project-card">
+              <h3>Easy Peasy App</h3>
+              <p>
+                Etiam cursus eros ac efficitur fringilla. Vestibulum dignissim
+                urna eget accumsan aliquam.
+              </p>
+              <div class="card-actions">
+                <span class="mdi mdi-star-outline"></span>
+                <span class="mdi mdi-eye-outline"></span>
+                <span class="mdi mdi-share-variant-outline"></span>
+              </div>
+            </article>
+            <article class="card project-card">
+              <h3>Ad Blocker</h3>
+              <p>
+                Quisque eget rutrum nisl. Nam augue justo, cursus vitae metus
+                vel, pharetra hendrerit felis.
+              </p>
+              <div class="card-actions">
+                <span class="mdi mdi-star-outline"></span>
+                <span class="mdi mdi-eye-outline"></span>
+                <span class="mdi mdi-share-variant-outline"></span>
+              </div>
+            </article>
+            <article class="card project-card">
+              <h3>Money Maker</h3>
+              <p>
+                Praesent convallis, libero quis congue elementum, nunc ante
+                faucibus sapien, ac scelerisque tortor purus sit amet ex.
+              </p>
+              <div class="card-actions">
+                <span class="mdi mdi-star-outline"></span>
+                <span class="mdi mdi-eye-outline"></span>
+                <span class="mdi mdi-share-variant-outline"></span>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="side-panels">
+          <div class="panel">
+            <h2>Announcements</h2>
+            <div class="panel-content">
+              <div class="announcement">
+                <h4>Site Maintenance</h4>
+                <p>
+                  Vestibulum condimentum tellus lacus, in accumsan elit maximus
+                  ac.
+                </p>
+              </div>
+              <div class="announcement">
+                <h4>Community Share Day</h4>
+                <p>Nam vel lectus tincidunt, rutrum nulla eu, ornare libero.</p>
+              </div>
+              <div class="announcement">
+                <h4>Updated Privacy Policy</h4>
+                <p>
+                  Phasellus efficitur nisi eget elit consectetur, eget
+                  condimentum ante auctor.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h2>Trending</h2>
+            <div class="panel-content">
+              <div class="trend">
+                <img src="assets/avatars/user2.jpg" alt="User avatar" />
+                <div>
+                  <p class="handle">@tegan</p>
+                  <p>World Peace Builder</p>
+                </div>
+              </div>
+              <div class="trend">
+                <img src="assets/avatars/user1.jpg" alt="User avatar" />
+                <div>
+                  <p class="handle">@morgan</p>
+                  <p>Super Cool Project</p>
+                </div>
+              </div>
+              <div class="trend">
+                <img src="assets/avatars/user2.jpg" alt="User avatar" />
+                <div>
+                  <p class="handle">@kendall</p>
+                  <p>Life Changing App</p>
+                </div>
+              </div>
+              <div class="trend">
+                <img src="assets/avatars/user1.jpg" alt="User avatar" />
+                <div>
+                  <p class="handle">@alex</p>
+                  <p>No Traffic Maker</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
